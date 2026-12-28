@@ -8,7 +8,7 @@
     <atom:link href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ko</language>
     <description>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0900</lastBuildDate>
     <itunes:author>마또</itunes:author>
     <itunes:summary>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,6 +21,23 @@
       <title>마또의 출근길 AI 라디오</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
     </image>
+    <item>
+      <title>2026-12-29 | Kimi K3.2 Flash·Hy4.1-Flash와 원칙·성공 기준·위험 등급</title>
+      <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
+      <guid isPermaLink="false">matto-radio-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/episodes/radio-2026-12-29.mp3" length="11952236" type="audio/mpeg"/>
+      <itunes:duration>00:24:54</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>오늘의 키워드: AI에게 일을 맡기는 환경을 만든다.
+코너 1 — 지난 하루 사이 AI 소식: Moonshot Kimi K3.2 Flash(100만 토큰, 저렴), Tencent Hy4.1-Flash(공개 가중치, 12B 활성), Meta Muse Glimmer 1.5(30B, 17GB RAM 로컬), 짧게 MOBIUS-1 Flash.
+코너 2 — 오늘의 딥다이브: Lauren Tan의 세 가지 스킬(디자인 원칙·프로젝트 목표·실증 조사)과 한 달 PR 3,000개의 '환경에 투자하기', Boris Cherny의 "코드를 다 읽지 않는다"와 Anthropic의 위험 등급별 검토, DeepLearning.AI The Batch의 '소프트웨어 공장'과 HumanLayer 교훈.
+코너 3 — 마또 프로젝트에 어떻게 쓸까: 마또랜드 게임 검수, 아침신문 자동화, Matto's Brain 볼트, 티처폼.</description>
+      <itunes:summary>오늘의 키워드: AI에게 일을 맡기는 환경을 만든다. Kimi K3.2 Flash·Hy4.1-Flash·Muse Glimmer 1.5 소식, Lauren Tan의 세 가지 스킬과 환경 투자, Boris Cherny의 위험 등급별 검토, 소프트웨어 공장. 마또 프로젝트 적용 아이디어.</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-28 | GPT-6.1 Terra·Antigravity와 개발자 실전 AI 활용법</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
