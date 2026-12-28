@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>마또의 출근길 AI 라디오</title>
+    <link>https://matto12-1.github.io/matto-radio/</link>
+    <atom:link href="https://matto12-1.github.io/matto-radio/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>ko</language>
+    <description>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</description>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <itunes:author>마또</itunes:author>
+    <itunes:summary>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <itunes:category text="Education"/>
+    <item>
+      <title>2026-12-28 | GPT-6.1 Terra·Antigravity와 개발자 실전 AI 활용법</title>
+      <link>https://matto12-1.github.io/matto-radio/</link>
+      <guid isPermaLink="false">matto-radio-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://matto12-1.github.io/matto-radio/episodes/radio-2026-12-28.mp3" length="12532652" type="audio/mpeg"/>
+      <itunes:duration>00:26:06</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>오늘의 키워드: 스스로 확인하기(검증을 앞당기기).
+코너 1 — 지난 이틀 사이 AI 소식: OpenAI GPT-6.1 Terra 공개, Google Antigravity Apps 오픈, DeepMind의 Gemini 암호 해독 방지 안전장치, OpenAI의 버치·스위너턴다이어(BSD) 추측 전체 증명 주장, 짧은 소식.
+코너 2 — 오늘의 딥다이브: Addy Osmani "How to hand Claude Code bigger work" 12가지, Shift Left(실수를 검사로 바꾸기), Sholto Douglas의 "가장 똑똑한 모델이 규칙에 너무 민감하다", Simon Willison의 기술 부채 이야기와 Armin Ronacher의 회고.
+코너 3 — 마또 프로젝트에 어떻게 쓸까: 마또랜드 게임 검수, 아침신문 자동화, Matto's Brain 볼트 관리, 티처폼.</description>
+      <itunes:summary>오늘의 키워드: 스스로 확인하기(검증을 앞당기기). GPT-6.1 Terra·Antigravity Apps·Gemini 안전장치·BSD 추측 소식, Addy Osmani의 Claude Code 활용 12가지 딥다이브, 마또 프로젝트 적용 아이디어.</itunes:summary>
+    </item>
+  </channel>
+</rss>
