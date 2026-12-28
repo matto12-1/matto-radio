@@ -4,8 +4,8 @@
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>마또의 출근길 AI 라디오</title>
-    <link>https://matto12-1.github.io/matto-radio/</link>
-    <atom:link href="https://matto12-1.github.io/matto-radio/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
+    <atom:link href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ko</language>
     <description>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</description>
     <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
@@ -17,10 +17,10 @@
     <itunes:category text="Education"/>
     <item>
       <title>2026-12-28 | GPT-6.1 Terra·Antigravity와 개발자 실전 AI 활용법</title>
-      <link>https://matto12-1.github.io/matto-radio/</link>
+      <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
       <guid isPermaLink="false">matto-radio-2026-12-28</guid>
       <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
-      <enclosure url="https://matto12-1.github.io/matto-radio/episodes/radio-2026-12-28.mp3" length="12532652" type="audio/mpeg"/>
+      <enclosure url="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/episodes/radio-2026-12-28.mp3" length="12532652" type="audio/mpeg"/>
       <itunes:duration>00:26:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
       <itunes:episode>1</itunes:episode>
