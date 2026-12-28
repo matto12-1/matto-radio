@@ -15,6 +15,12 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
     <itunes:category text="Education"/>
+    <itunes:image href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg"/>
+    <image>
+      <url>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg</url>
+      <title>마또의 출근길 AI 라디오</title>
+      <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
+    </image>
     <item>
       <title>2026-12-28 | GPT-6.1 Terra·Antigravity와 개발자 실전 AI 활용법</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
@@ -30,6 +36,7 @@
 코너 2 — 오늘의 딥다이브: Addy Osmani "How to hand Claude Code bigger work" 12가지, Shift Left(실수를 검사로 바꾸기), Sholto Douglas의 "가장 똑똑한 모델이 규칙에 너무 민감하다", Simon Willison의 기술 부채 이야기와 Armin Ronacher의 회고.
 코너 3 — 마또 프로젝트에 어떻게 쓸까: 마또랜드 게임 검수, 아침신문 자동화, Matto's Brain 볼트 관리, 티처폼.</description>
       <itunes:summary>오늘의 키워드: 스스로 확인하기(검증을 앞당기기). GPT-6.1 Terra·Antigravity Apps·Gemini 안전장치·BSD 추측 소식, Addy Osmani의 Claude Code 활용 12가지 딥다이브, 마또 프로젝트 적용 아이디어.</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg"/>
     </item>
   </channel>
 </rss>
