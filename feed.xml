@@ -8,7 +8,7 @@
     <atom:link href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ko</language>
     <description>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0900</lastBuildDate>
     <itunes:author>마또</itunes:author>
     <itunes:summary>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,6 +21,23 @@
       <title>마또의 출근길 AI 라디오</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
     </image>
+    <item>
+      <title>2026-12-30 | MiniCPM-o 5.5·MAGI-2·Mundus와 만들었다가 지우기(Build to Delete)</title>
+      <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
+      <guid isPermaLink="false">matto-radio-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/episodes/radio-2026-12-30.mp3" length="12071852" type="audio/mpeg"/>
+      <itunes:duration>00:25:09</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>오늘의 키워드: 만들었다가 지우기(Build to Delete).
+코너 1 — 지난 하루 사이 AI 소식: OpenBMB MiniCPM-o 5.5(듣고 보고 말하며 도구를 쓰는 35B 공개 모델), Sand.ai MAGI-2(영상+소리 동시 생성 482B 공개 모델), Speridlabs Mundus Dev(사진·글로 3D 장면), 짧게 더 Anthropic 기기 확인 검사 철회·Google Gemini 4 코드 복사 발표.
+코너 2 — 오늘의 딥다이브: 하네스의 구조와 보충 구분, Anthropic Labs·Vercel d0·플랫폼 팀의 실제 삭제 사례, 새 모델이 나올 때마다 하나씩 꺼 보고 지우는 네 단계, Lauren Tan의 기계적 강제·Shift Left 실험, Simon Willison의 AI 영상 편집 회고.
+코너 3 — 마또 프로젝트에 어떻게 쓸까: 마또랜드 게임 검수, 할머니 식당 게임, 아침신문 자동화, Matto's Brain 볼트·슬랙 비서.</description>
+      <itunes:summary>오늘의 키워드: 만들었다가 지우기(Build to Delete). MiniCPM-o 5.5·MAGI-2·Mundus 소식, 하네스의 구조와 보충 구분, Anthropic Labs·Vercel·플랫폼 팀의 삭제 사례, 네 단계 실천법, Lauren Tan·Simon Willison 이야기. 마또 프로젝트 적용 아이디어.</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-29 | Kimi K3.2 Flash·Hy4.1-Flash와 원칙·성공 기준·위험 등급</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
