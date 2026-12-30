@@ -8,7 +8,7 @@
     <atom:link href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ko</language>
     <description>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 +0900</lastBuildDate>
     <itunes:author>마또</itunes:author>
     <itunes:summary>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,6 +21,23 @@
       <title>마또의 출근길 AI 라디오</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
     </image>
+    <item>
+      <title>2026-12-31 | Qwen4-35B-A3B·Qwen-Image-3.5·SeedWorld와 여러 AI가 한 저장소를 쓸 때 먼저 무너지는 것</title>
+      <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
+      <guid isPermaLink="false">matto-radio-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
+      <enclosure url="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/episodes/radio-2026-12-31.mp3" length="11993900" type="audio/mpeg"/>
+      <itunes:duration>00:24:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>오늘의 키워드: 여러 AI에게 같은 방을 쓰게 할 때, 뭐가 먼저 무너질까.
+코너 1 — 지난 하루 사이 AI 소식: Alibaba Qwen4-35B-A3B(35B-A3B, 아파치 2.0, 100만 토큰), Qwen-Image-3.5(참고 이미지 10장, 투명 배경, 100번 수정 유지), ByteDance SeedWorld 1.0 Preview(4D 세계 모델, 기업 초대제), 짧게 더 Kimi K3.2 Flash API·Xiaomi-Robotics-2.
+코너 2 — 오늘의 딥다이브: Artem Dolobanko의 30일 기록(709세션, 1,052커밋)과 무너진 순서 — 공유 작업 폴더(워크트리), 공유 repo 설정·stash(bisect 사고), 동시 배포와 /tmp 잠금, 같은 일을 한 두 세션(대기열). 일곱 가지 처방과 실전 순서, 검사는 남이.
+코너 3 — 마또 프로젝트에 어떻게 쓸까: 게임 하나에 AI 하나(마또랜드·겨울 안전 게임·무장 독립군 탈출 슈터·시골 생존 농장·이순신의 바다), 세 컴퓨터 공용 서랍, 올리기 전 시험 문, AI 현황판 대기열, 분리배출 릴, HANDOVER 쪽지.</description>
+      <itunes:summary>오늘의 키워드: 여러 AI에게 같은 방을 쓰게 할 때, 뭐가 먼저 무너질까. Qwen4-35B-A3B·Qwen-Image-3.5·SeedWorld 소식, 여러 AI가 한 저장소에서 겪은 사고와 워크트리·공용 잠금·대기열 처방, 마또 프로젝트 적용 아이디어.</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-30 | MiniCPM-o 5.5·MAGI-2·Mundus와 만들었다가 지우기(Build to Delete)</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
