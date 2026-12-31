@@ -8,7 +8,7 @@
     <atom:link href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ko</language>
     <description>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 07:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:00:00 +0900</lastBuildDate>
     <itunes:author>마또</itunes:author>
     <itunes:summary>매일 아침 출근길에 듣는 AI 소식 라디오. 지난 하루 이틀 사이의 AI 신기술과 현업 개발자들의 실전 활용법을 25~30분에 정리하고, 마지막에 마또 프로젝트에 어떻게 쓸지 이야기합니다.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -21,6 +21,23 @@
       <title>마또의 출근길 AI 라디오</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
     </image>
+    <item>
+      <title>2027-01-01 | River-1-Base·LLaDA3.0-Air와 AI가 자기 일을 스스로 확인하게 만드는 12가지</title>
+      <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
+      <guid isPermaLink="false">matto-radio-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+      <enclosure url="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/episodes/radio-2027-01-01.mp3" length="12293804" type="audio/mpeg"/>
+      <itunes:duration>00:25:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>오늘의 키워드: AI가 자기 일을 스스로 확인하게 만들면 더 큰 일을 맡길 수 있다.
+코너 1 — 지난 하루 사이 AI 소식: River-1-Base(2조 6,600억 중 528억 활성, 100만 토큰, 네 명이 60일, 공개 가중치), 앤트그룹 LLaDA3.0-Air-Preview(1240억/55억 활성 비전-언어, 자기추측 디코딩 3.27배, MIT), 짧게 더 Qwen-Audio-4.
+코너 2 — 오늘의 딥다이브: 애디 오스마니(Anthropic Claude Code 팀)의 "Claude Code에게 더 큰 일 맡기는 12가지 팁" — 앱 여는 법 가르치기, 가장 큰 버전으로 문제 주기, 결과·숫자만 말하고 순서는 맡기기, 시작 전 인터뷰, 두 번째 AI의 반박, 끝낼 때 시험 돌리기, 두 번 지적은 규칙으로, 자동 모드 허락 범위, 클라우드로 보내기, 잔일 예약, /ship, 리뷰 전 '안 본 것' 묻기. 12월 31일 덧붙임(검증 루프를 개선하라), 셀코그의 직접 시험, 실전 순서.
+코너 3 — 마또 프로젝트에 어떻게 쓸까: 겨울 안전 게임(열다섯 고침·재검수), 무장 독립군 탈출 슈터·시골 생존 농장(새 눈 검토·채점표), AI 현황판(AI OFFICE), Claude와 Codex 나눔(1월 1일 밤 측정).</description>
+      <itunes:summary>오늘의 키워드: AI가 자기 일을 스스로 확인하게 만들기. River-1-Base·LLaDA3.0-Air 소식, 애디 오스마니의 Claude Code 12가지 팁과 12월 31일 검증 루프 조언, 셀코그 시험, 마또 프로젝트 적용 아이디어.</itunes:summary>
+      <itunes:image href="https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/cover.jpg"/>
+    </item>
     <item>
       <title>2026-12-31 | Qwen4-35B-A3B·Qwen-Image-3.5·SeedWorld와 여러 AI가 한 저장소를 쓸 때 먼저 무너지는 것</title>
       <link>https://cdn.jsdelivr.net/gh/matto12-1/matto-radio@main/index.html</link>
